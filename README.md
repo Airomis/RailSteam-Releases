@@ -2,7 +2,11 @@
 
 ## [⬇ Download RailSteam.jar](https://github.com/Airomis/RailSteam-Releases/releases/latest/download/RailSteam.jar)
 
-**Click the link above to download the latest plugin directly.** GitHub’s green **Code → Download ZIP** button downloads the repository files instead.
+## [⬇ Download the RailSteam texture pack for players](https://github.com/Airomis/RailSteam-Releases/raw/refs/heads/main/RailSteam-Pack.zip)
+
+If the automatic download fails, save **RailSteam-Pack.zip** and leave it zipped. In Minecraft Java Edition, open **Options → Resource Packs → Open Pack Folder**, copy the ZIP into that folder and enable it. Replace any older manual copy. This link stays the same when the pack is updated.
+
+GitHub’s green **Code → Download ZIP** button downloads the repository files instead.
 
 ### Fresh install
 
